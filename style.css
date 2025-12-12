@@ -1,0 +1,44 @@
+body {
+    background: #0d1117;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.player {
+    width: 300px;
+    text-align: center;
+}
+
+.cover {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.title {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.artist {
+    color: #bbb;
+    margin-top: -5px;
+}
+
+#progress {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.controls button {
+    background: #1db954;
+    border: none;
+    color: white;
+    font-size: 20px;
+    border-radius: 50%;
+    padding: 10px 15px;
+    margin: 10px;
+    cursor: pointer;
+}

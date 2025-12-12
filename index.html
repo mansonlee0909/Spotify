@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>Spotify Style Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player">
+    <img class="cover" src="https://i.scdn.co/image/ab67616d0000b273e0eaa90bf34e66b4a79e5d1a" alt="Album Cover">
+
+    <h2 class="title">Song Title</h2>
+    <p class="artist">Artist Name</p>
+
+    <audio id="audio" src="song.mp3"></audio>
+
+    <input type="range" id="progress" value="0">
+
+    <div class="controls">
+        <button id="prevBtn">⏮️</button>
+        <button id="playBtn">▶️</button>
+        <button id="nextBtn">⏭️</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
